@@ -1,6 +1,6 @@
 cask "canopy" do
-  version "0.1.1"
-  sha256 "7096b317662ca449fbed65172fd2eb30de2c836fcea5fda686399f79d86ebe03"
+  version "0.1.2"
+  sha256 "0cf1a9957ab8f1fcd8628e25f9c77d0eb7e98cc447a5d156428ff548e19f78f0"
 
   url "https://downloads.flycanopy.app/v#{version}/Canopy-#{version}-arm64.dmg"
   name "Canopy"
@@ -21,6 +21,6 @@ cask "canopy" do
 
   zap trash: [
     "~/Library/Application Support/Canopy",
-    "~/Library/Preferences/com.masonhuemmer.canopy.mac.plist",
+    "~/Library/Preferences/com.flycanopy.canopy.mac.plist",
   ]
 end
