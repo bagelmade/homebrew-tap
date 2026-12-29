@@ -1,11 +1,11 @@
 cask "canopy" do
-  version "0.1.11"
-  sha256 "594f0be580a72f33385c0eb01dce45cd78cf58c32b4c20feb3886432b624d7b6"
+  version "0.1.12"
+  sha256 "6e6e1f8416fbe4de75b39ee563c006954a028cc071f4b29695421709c98ef154"
 
-  url "https://downloads.flycanopy.app/v#{version}/Canopy-#{version}-arm64.dmg"
+  url "https://downloads.bagelmade.com/v#{version}/Canopy-#{version}-arm64.dmg"
   name "Canopy"
   desc "Encrypted wireless virtual microphone, 60 FPS Mac display viewer, and voice companion for iOS & macOS"
-  homepage "https://flycanopy.app"
+  homepage "https://bagelmade.com/canopy/"
 
   depends_on macos: ">= :golden_gate"
   depends_on arch: :arm64
