@@ -1,6 +1,6 @@
 cask "canopy" do
-  version "0.1.3"
-  sha256 "a55dc7af53ab290847afa0340b02434fe3d42294015735a10381394e2bd97dd3"
+  version "0.1.4"
+  sha256 "15e9c3ba74f311567b9839918b099a0bce8909c61cbe5b59ee2fc42bd082e51d"
 
   url "https://downloads.flycanopy.app/v#{version}/Canopy-#{version}-arm64.dmg"
   name "Canopy"
